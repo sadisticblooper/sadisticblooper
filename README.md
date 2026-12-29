@@ -21,8 +21,5 @@ and automation. No real name required. The code is the introduction.
 
 ## Public GitHub activity
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=sadisticblooper&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sadisticblooper&layout=compact&langs_count=6&theme=tokyonight&hide_border=true)
-
 ![Contribution streak](https://streak-stats.demolab.com/?user=sadisticblooper&theme=tokyonight&hide_border=true)
+
