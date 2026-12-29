@@ -20,6 +20,9 @@ and automation. No real name required. The code is the introduction.
 `C#` · `.NET MAUI` · `Blazor` · `Python` · `Android` · `Unity`
 
 ## Public GitHub activity
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sadisticblooper&theme=tokyonight)
+
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sadisticblooper&theme=tokyonight)
 
 ![Contribution streak](https://streak-stats.demolab.com/?user=sadisticblooper&theme=tokyonight&hide_border=true)
 
