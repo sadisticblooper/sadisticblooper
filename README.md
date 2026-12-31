@@ -4,7 +4,7 @@
 I build Unity asset tools, Android utilities, reverse-engineering experiments,
 and automation. No real name required. The code is the introduction.
 
-## Featured builds
+## Featured builds.
 
 - **[UAV](https://github.com/sadisticblooper/UAV)** — Explore, inspect, and
   export Unity assets directly on Android with .NET MAUI and Blazor.
