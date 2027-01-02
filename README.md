@@ -19,9 +19,7 @@ and automation.
 
 `C#` · `.NET MAUI` · `Blazor` · `Python` · `Android` · `Unity`
 
-## Public GitHub activity
 
 ![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sadisticblooper&theme=tokyonight)
 
-![Contribution streak](https://streak-stats.demolab.com/?user=sadisticblooper&theme=tokyonight&hide_border=true)
 
