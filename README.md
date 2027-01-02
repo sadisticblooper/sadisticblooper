@@ -2,7 +2,7 @@
 **Breaking things responsibly.**
 
 I build Unity asset tools, Android utilities, reverse-engineering experiments,
-and automation. No real name required. The code is the introduction.
+and automation. 
 
 ## Featured builds.
 
